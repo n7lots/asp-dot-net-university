@@ -1,0 +1,68 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "ASP.NET Практика";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white">
+            <h4 class="mb-0">Практичні завдання:</h4>
+        </div>
+        <div class="card-body">
+            <ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="tab-student-info" data-bs-toggle="pill" data-bs-target="#content-student" type="button" role="tab">Студент</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-task1" data-bs-toggle="pill" data-bs-target="#content-task1" type="button" role="tab">Завдання 1</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-task2" data-bs-toggle="pill" data-bs-target="#content-task2" type="button" role="tab">Завдання 2</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-task3" data-bs-toggle="pill" data-bs-target="#content-task3" type="button" role="tab">Завдання 3</button>
+                </li>
+            </ul>
+
+            <div class="tab-content border-top pt-3" id="pills-tabContent">
+                
+                <div class="tab-pane fade show active" id="content-student" role="tabpanel">
+                    <div class="alert alert-info">
+                        <p><strong>ПІБ:</strong> Васильєв Вадим Дмитрович</p>
+                        <p><strong>Група:</strong> ІПЗ-22-1</p>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="content-task1" role="tabpanel">
+                    <h5>Завдання №1</h5>
+                    <p>В процесі...</p>
+                </div>
+
+                <div class="tab-pane fade" id="content-task2" role="tabpanel">
+                    <h5>Завдання №2</h5>
+                    <p>В процесі...</p>
+                </div>
+
+                <div class="tab-pane fade" id="content-task3" role="tabpanel">
+                    <h5>Завдання №3</h5>
+                    <p>В процесі...</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        var triggerTabList = [].slice.call(document.querySelectorAll('#pills-tab button'))
+        triggerTabList.forEach(function (triggerEl) {
+            var tabTrigger = new bootstrap.Tab(triggerEl)
+            triggerEl.addEventListener('click', function (event) {
+                event.preventDefault()
+                tabTrigger.show()
+            })
+        })
+    </script>
+}

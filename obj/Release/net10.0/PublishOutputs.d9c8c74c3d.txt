@@ -1,0 +1,7 @@
+D:\MyWebApp\publish\MyWebApp.exe
+D:\MyWebApp\publish\appsettings.Development.json
+D:\MyWebApp\publish\appsettings.json
+D:\MyWebApp\publish\MyWebApp.dll
+D:\MyWebApp\publish\MyWebApp.deps.json
+D:\MyWebApp\publish\MyWebApp.runtimeconfig.json
+D:\MyWebApp\publish\MyWebApp.pdb
